@@ -1,0 +1,12 @@
+
+order_id,product,region,sales,quantity,date
+1,Laptop,North,85000,5,2025-01-10
+2,Mobile,South,40000,10,2025-01-12
+3,Tablet,East,30000,6,2025-02-01
+4,Laptop,West,95000,7,2025-02-05
+5,Mobile,North,45000,11,2025-03-10
+6,Tablet,South,35000,8,2025-03-18
+7,Laptop,East,120000,9,2025-04-05
+8,Mobile,West,55000,12,2025-04-22
+9,Tablet,North,25000,4,2025-05-01
+10,Laptop,South,130000,10,2025-05-15
